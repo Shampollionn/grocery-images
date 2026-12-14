@@ -5,4 +5,10 @@
    "count": 7383
   }
  }
+ "stores": {
+  "checkers": {
+   "file": "checkers.json",
+   "count": 13514
+  }
+ }
 }
