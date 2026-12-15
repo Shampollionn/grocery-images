@@ -1,14 +1,12 @@
 {
- "stores": {
-  "shoprite": {
-   "file": "shoprite.json",
-   "count": 7383
+  "stores": {
+    "shoprite": {
+      "file": "shoprite.json",
+      "count": 7383
+    },
+    "checkers": {
+      "file": "checkers.json",
+      "count": 13514
+    }
   }
- }
- "stores": {
-  "checkers": {
-   "file": "checkers.json",
-   "count": 13514
-  }
- }
 }
