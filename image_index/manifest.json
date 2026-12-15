@@ -8,5 +8,11 @@
       "file": "checkers.json",
       "count": 13514
     }
+  },
+  "stores": {
+  "woolies": {
+   "file": "woolies.json",
+   "count": 8054
   }
+ }
 }
