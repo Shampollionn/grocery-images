@@ -1,18 +1,7 @@
 {
   "stores": {
-    "shoprite": {
-      "file": "shoprite.json",
-      "count": 7383
-    },
-    "checkers": {
-      "file": "checkers.json",
-      "count": 13514
-    }
-  },
-  "stores": {
-  "woolies": {
-   "file": "woolies.json",
-   "count": 8054
+    "shoprite":   { "file": "shoprite.json",   "count": 7383 },
+    "checkers":   { "file": "checkers.json",   "count": 13514 },
+    "woolworths": { "file": "woolworths.json", "count": 8054 }
   }
- }
 }
