@@ -7,6 +7,6 @@
     "dischem": { "file": "dischem.json", "count": 7212},
     "spar": {"file": "spar.json", "count": 8669},
     "pnp": {"file": "pnp.json", "count": 24914},
-    "clicks": {"file": "clicks.json", "count": 7986},
+    "clicks": {"file": "clicks.json", "count": 16309},
   }
 }
