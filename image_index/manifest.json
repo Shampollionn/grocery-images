@@ -8,5 +8,6 @@
     "spar": {"file": "spar.json", "count": 8669},
     "pnp": {"file": "pnp.json", "count": 24914},
     "clicks": {"file": "clicks.json", "count": 16309},
+    "takealot": {"file": "takealot.json","count": 26410}
   }
 }
