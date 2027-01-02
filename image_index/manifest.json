@@ -1,6 +1,6 @@
 {
   "stores": {
-    "shoprite":   { "file": "shoprite.json",   "count": 8955 },
+    "shoprite":   { "file": "shoprite.json",   "count": 11872 },
     "checkers":   { "file": "checkers.json",   "count": 13514 },
     "woolworths": { "file": "woolworths.json", "count": 12744 },
      "makro": {"file": "makro.json", "count":15289 },
